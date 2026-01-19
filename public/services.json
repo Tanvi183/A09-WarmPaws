@@ -1,0 +1,74 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Coat & Bootie Fitting",
+    "providerName": "The Furry Wardrobe",
+    "providerEmail": "info@furrywardrobe.com",
+    "price": 35,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom fitting session for insulated winter coats and protective booties to shield paws from ice and salt.",
+    "image": "https://i.ibb.co.com/7d3MbfFB/gallery-2.jpg",
+    "category": "Clothing & Gear"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Cold Weather Paw Treatment & Massage",
+    "providerName": "Paw-dicure & Spa",
+    "providerEmail": "hello@pawspaservices.com",
+    "price": 30,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Soothes dry, cracked paws with natural, pet-safe moisturizing balm and a gentle massage to improve circulation.",
+    "image": "https://i.ibb.co.com/KxwMjG52/gallery-1.jpg",
+    "category": "Grooming & Wellness"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Indoor Winter Enrichment Session",
+    "providerName": "Happy Paws Daycare",
+    "providerEmail": "contact@happypaws.net",
+    "price": 45,
+    "rating": 4.7,
+    "slotsAvailable": 5,
+    "description": "90-minute indoor session focusing on stimulating puzzle toys, agility games, and interactive play to combat winter boredom.",
+    "image": "https://i.ibb.co.com/Zp6FCcBv/gallery-3.jpg",
+    "category": "Activity & Training"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Pet-Safe Anti-Freeze & De-Icer Education",
+    "providerName": "Veterinary Outreach",
+    "providerEmail": "education@vetoutreach.org",
+    "price": 15,
+    "rating": 5.0,
+    "slotsAvailable": 10,
+    "description": "An essential seminar on identifying household toxins (like anti-freeze) and choosing pet-friendly ice melting products for sidewalks.",
+    "image": "https://i.ibb.co.com/skrRBVy/gallery-4.jpg",
+    "category": "Safety & Education"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Senior Pet Joint Care Check-up",
+    "providerName": "Dr. Comfort Vet Clinic",
+    "providerEmail": "appointments@drcomfortvet.com",
+    "price": 60,
+    "rating": 4.9,
+    "slotsAvailable": 2,
+    "description": "A focused veterinary check-up to assess joint health in senior pets, often worsened by cold weather, including recommendations for supplements and pain management.",
+    "image": "https://i.ibb.co.com/p63KqbPc/gallery-5.jpg",
+    "category": "Veterinary & Health"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Heated Bed & Shelter Consultation",
+    "providerName": "Cozy Critter Home Solutions",
+    "providerEmail": "sales@cozycritters.com",
+    "price": 20,
+    "rating": 4.6,
+    "slotsAvailable": 6,
+    "description": "Personalized advice on selecting the best heated beds, warming pads, or insulated outdoor shelters for pets sensitive to the cold.",
+    "image": "https://i.ibb.co.com/TB8ZPhzq/image-2.jpg",
+    "category": "Home & Comfort"
+  }
+]
